@@ -27,7 +27,21 @@ Both tutorials are part of Dataquest's Data Engineer Career Path.
 
 ## Spark UI
 
-With these optimizations the pipeline runs approximately 80% faster. The baseline ETL pipeline code (without any optimizations) can take up to 47 seconds to complete, while the optimized AQE pipeline only takes approximately 9 seconds.
+The Stages tab displays a summary page that shows the current state of all stages of all jobs in the Spark application:
+
+![Spark UI Stages](https://github.com/BrendonKaukonummi/etl-pipeline-pyspark/blob/main/pyspark-optimization-tutorial/Screenshot%202026-12-17%20194915.png)
+
+SQL Plan Visualization:
+
+![Spark UI Stages](https://github.com/BrendonKaukonummi/etl-pipeline-pyspark/blob/main/pyspark-optimization-tutorial/Screenshot%202026-12-17%20194729.png)
+
+Final pipeline results:
+
+![Pipeline results](https://github.com/BrendonKaukonummi/etl-pipeline-pyspark/blob/main/pyspark-optimization-tutorial/Screenshot%202026-12-17%20202301.png)
+
+With these optimizations the pipeline runs approximately 80% faster. The baseline ETL pipeline code can take up to 47 seconds to complete, while the optimized AQE pipeline only takes approximately 9 seconds.
+
+These optimizations scale: With 75,000 records instead of 75, the improvements would be even clearer.
 
 ## Setup
 
